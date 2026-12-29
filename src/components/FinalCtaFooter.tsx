@@ -1,5 +1,5 @@
 import heroCoronaImg from '../assets/images/hero_solar_corona_1798562274156.jpg';
-import { AUTHOR_EMAIL, WA_LINKS, WHATSAPP_DISPLAY } from '../data/bookData';
+import { AUTHOR_EMAIL, WA_LINKS } from '../data/bookData';
 import { WhatsAppButton, WhatsAppIcon } from './WhatsAppButton';
 
 export function FinalCtaFooter() {
@@ -35,7 +35,7 @@ export function FinalCtaFooter() {
 
           <div className="mt-9 flex justify-center">
             <WhatsAppButton href={WA_LINKS.general} size="lg" fullWidth>
-              Solicitar PDF en WhatsApp ({WHATSAPP_DISPLAY})
+              Solicitar PDF en WhatsApp — Presiona aquí
             </WhatsAppButton>
           </div>
         </div>

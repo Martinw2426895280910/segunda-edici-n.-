@@ -1,5 +1,5 @@
 import { BookOpen, GraduationCap, Sparkles } from 'lucide-react';
-import studyClassroomImg from '../assets/images/study_classroom_scene_1798562275513.jpg';
+import studyEditorImg from '../assets/images/study_editor_male_scene_1798565397397.jpg';
 import {
   AUDIENCE_ITEMS,
   INCLUDE_ITEMS,
@@ -59,8 +59,8 @@ export function AudienceAndIncludes() {
             <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#091022]">
               <div className="aspect-[4/3] w-full overflow-hidden">
                 <img
-                  src={studyClassroomImg}
-                  alt="Investigadora estudiando una guía visual de astronomía solar en una tablet bajo luz cálida"
+                  src={studyEditorImg}
+                  alt="Editor científico revisando la guía visual de astronomía solar en una tablet bajo luz cálida"
                   loading="lazy"
                   referrerPolicy="no-referrer"
                   className="h-full w-full object-cover"

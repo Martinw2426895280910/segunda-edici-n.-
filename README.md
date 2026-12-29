@@ -51,7 +51,7 @@ git push -u origin main
 
 ## Personalización rápida
 
-Todo el texto, el número de WhatsApp (`+54 3772636749`), los mensajes automáticos, las láminas, los 13 capítulos y las preguntas frecuentes están centralizados en:
+Todo el texto, el número de WhatsApp, los mensajes automáticos, las láminas, los 13 capítulos y las preguntas frecuentes están centralizados en:
 
 ```
 src/data/bookData.ts

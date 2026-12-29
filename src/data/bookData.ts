@@ -1,5 +1,4 @@
 export const WHATSAPP_NUMBER = '543772636749';
-export const WHATSAPP_DISPLAY = '+54 3772636749';
 export const AUTHOR_EMAIL = 'albertomartinwhite@gmail.com';
 
 export function buildWhatsAppUrl(message: string): string {
@@ -279,6 +278,6 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: '¿Puedo hacer una consulta antes de comprar?',
     answer:
-      'Claro, escribime directo al WhatsApp +543772636749 usando el botón de abajo y te respondo personalmente.',
+      'Claro, escribime directo por WhatsApp presionando el botón de abajo y te respondo personalmente.',
   },
 ];

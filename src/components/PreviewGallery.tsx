@@ -1,5 +1,5 @@
 import { ZoomIn } from 'lucide-react';
-import { PREVIEW_PLATES, WA_LINKS, WHATSAPP_DISPLAY } from '../data/bookData';
+import { PREVIEW_PLATES, WA_LINKS } from '../data/bookData';
 import { WhatsAppButton } from './WhatsAppButton';
 
 interface PreviewGalleryProps {
@@ -74,8 +74,15 @@ export function PreviewGallery({ onOpenLightbox }: PreviewGalleryProps) {
             Quiero el PDF completo en mi WhatsApp
           </WhatsAppButton>
           <p className="text-sm text-[#b9b3a6]">
-            Respuesta rápida directa al WhatsApp{' '}
-            <span className="font-mono text-[#f4f1ea]">{WHATSAPP_DISPLAY}</span>
+            Respuesta rápida directa por WhatsApp:{' '}
+            <a
+              href={WA_LINKS.general}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-[#f5c451] underline underline-offset-4 hover:text-[#ffd875] transition-colors"
+            >
+              presiona aquí
+            </a>
           </p>
         </div>
       </div>

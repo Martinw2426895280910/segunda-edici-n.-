@@ -1,6 +1,6 @@
 import { Mail } from 'lucide-react';
 import bonusPlatformImg from '../assets/images/bonus_solar_platform_1798562274733.jpg';
-import { AUTHOR_EMAIL, WA_LINKS, WHATSAPP_DISPLAY } from '../data/bookData';
+import { AUTHOR_EMAIL, WA_LINKS } from '../data/bookData';
 import { WhatsAppButton } from './WhatsAppButton';
 
 export function BonusAndAuthor() {
@@ -31,8 +31,15 @@ export function BonusAndAuthor() {
                 </WhatsAppButton>
               </div>
               <p className="mt-3 text-xs sm:text-sm text-[#b9b3a6]">
-                Coordinación directa y entrega inmediata por WhatsApp{' '}
-                <span className="font-mono text-[#f4f1ea]">{WHATSAPP_DISPLAY}</span>
+                Coordinación directa y entrega inmediata por WhatsApp:{' '}
+                <a
+                  href={WA_LINKS.general}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-[#f5c451] underline underline-offset-4 hover:text-[#ffd875] transition-colors"
+                >
+                  presiona aquí
+                </a>
               </p>
             </div>
 

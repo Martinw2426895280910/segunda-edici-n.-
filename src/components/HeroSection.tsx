@@ -4,7 +4,6 @@ import {
   BOOK_COVER,
   STATS,
   WA_LINKS,
-  WHATSAPP_DISPLAY,
 } from '../data/bookData';
 import { WhatsAppButton } from './WhatsAppButton';
 
@@ -82,7 +81,15 @@ export function HeroSection({ onOpenLightbox }: HeroSectionProps) {
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <Check className="h-4 w-4 text-[#f5c451] shrink-0" />
-                Atención por WhatsApp {WHATSAPP_DISPLAY}
+                Atención por WhatsApp:{' '}
+                <a
+                  href={WA_LINKS.inquiry}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-[#f5c451] underline underline-offset-4 hover:text-[#ffd875] transition-colors"
+                >
+                  presiona aquí
+                </a>
               </span>
             </div>
           </div>
