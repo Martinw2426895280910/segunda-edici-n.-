@@ -1,0 +1,6 @@
+{
+  "name": "Anatomía Solar — Futura Biotech",
+  "description": "Guía visual de 30 páginas sobre física y estructura del Sol por Bioq. Dr. Martin White. 16 láminas científicas, 13 capítulos y bono interactivo 3D.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
