@@ -4,7 +4,7 @@ import {
   WORKBOOK_CHALLENGES,
   WORKBOOK_FEATURES,
 } from '../data/bookData';
-import { WhatsAppButton } from './WhatsAppButton';
+import { HotmartButton } from './HotmartButton';
 
 export function WorkbooksGiftSection() {
   return (
@@ -127,11 +127,11 @@ export function WorkbooksGiftSection() {
             </div>
 
             <div className="pt-2 flex flex-col items-start gap-3">
-              <WhatsAppButton href={WA_LINKS.workbooks} size="lg" fullWidth>
-                Quiero el libro + 2 cuadernillos gratis
-              </WhatsAppButton>
+              <HotmartButton size="lg" fullWidth>
+                Comprar + 2 cuadernillos gratis
+              </HotmartButton>
               <p className="text-sm text-[#b9b3a6]">
-                Envío directo por WhatsApp:{' '}
+                Pago seguro en Hotmart o por WhatsApp:{' '}
                 <a
                   href={WA_LINKS.workbooks}
                   target="_blank"

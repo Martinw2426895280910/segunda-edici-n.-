@@ -1,5 +1,6 @@
 import heroCoronaImg from '../assets/images/hero_solar_corona_1798562274156.jpg';
 import { AUTHOR_EMAIL, WA_LINKS } from '../data/bookData';
+import { HotmartButton } from './HotmartButton';
 import { WhatsAppButton, WhatsAppIcon } from './WhatsAppButton';
 
 export function FinalCtaFooter() {
@@ -31,12 +32,15 @@ export function FinalCtaFooter() {
             Llevate la edición corregida de 30 páginas de{' '}
             <strong className="font-semibold text-[#faf7f0]">Anatomía Solar</strong>{' '}
             + 2 cuadernillos prácticos de regalo + acceso al bono interactivo 3D
-            directamente por WhatsApp.
+            con pago inmediato en Hotmart o atención por WhatsApp.
           </p>
 
-          <div className="mt-9 flex justify-center">
-            <WhatsAppButton href={WA_LINKS.general} size="lg" fullWidth>
-              Solicitar PDF en WhatsApp — Presiona aquí
+          <div className="mt-9 flex flex-col sm:flex-row items-center justify-center gap-4">
+            <HotmartButton size="lg" fullWidth>
+              Comprar ahora en Hotmart
+            </HotmartButton>
+            <WhatsAppButton href={WA_LINKS.general} variant="gold" size="md" fullWidth>
+              WhatsApp — Presiona aquí
             </WhatsAppButton>
           </div>
         </div>

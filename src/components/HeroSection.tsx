@@ -5,6 +5,7 @@ import {
   STATS,
   WA_LINKS,
 } from '../data/bookData';
+import { HotmartButton } from './HotmartButton';
 import { WhatsAppButton } from './WhatsAppButton';
 
 interface HeroSectionProps {
@@ -60,17 +61,23 @@ export function HeroSection({ onOpenLightbox }: HeroSectionProps) {
             </p>
 
             <div className="mt-9 flex flex-col sm:flex-row sm:items-center gap-4">
-              <WhatsAppButton href={WA_LINKS.general} size="lg" fullWidth>
-                Solicitar el PDF por WhatsApp
-              </WhatsAppButton>
+              <HotmartButton id="payment_button" size="lg" fullWidth>
+                Comprar ahora en Hotmart
+              </HotmartButton>
 
+              <WhatsAppButton href={WA_LINKS.general} variant="gold" size="md" fullWidth>
+                Pedir por WhatsApp
+              </WhatsAppButton>
+            </div>
+
+            <div className="mt-4">
               <a
                 href="#vista-previa"
-                className="inline-flex items-center justify-center gap-2 px-4 py-3 text-sm sm:text-base font-medium text-[#e7e2d7] hover:text-[#f5c451] transition-colors whitespace-nowrap"
+                className="inline-flex items-center gap-2 text-sm font-medium text-[#d7d2c6] hover:text-[#f5c451] transition-colors whitespace-nowrap"
               >
                 <Eye className="h-4 w-4 text-[#f5c451] shrink-0" />
                 <span className="underline underline-offset-8 decoration-white/25 hover:decoration-[#f5c451]">
-                  Ver un adelanto
+                  Ver un adelanto del interior
                 </span>
               </a>
             </div>

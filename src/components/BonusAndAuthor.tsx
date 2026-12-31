@@ -1,7 +1,7 @@
 import { Mail } from 'lucide-react';
 import bonusPlatformImg from '../assets/images/bonus_solar_platform_1798562274733.jpg';
 import { AUTHOR_EMAIL, WA_LINKS } from '../data/bookData';
-import { WhatsAppButton } from './WhatsAppButton';
+import { HotmartButton } from './HotmartButton';
 
 export function BonusAndAuthor() {
   return (
@@ -25,11 +25,11 @@ export function BonusAndAuthor() {
             </p>
 
             <div className="mt-8 flex flex-col items-start gap-3">
-              <WhatsAppButton href={WA_LINKS.general} size="lg" fullWidth>
-                Quiero el PDF + Regalos + Bono 3D
-              </WhatsAppButton>
+              <HotmartButton size="lg" fullWidth>
+                Comprar PDF + Regalos + Bono 3D
+              </HotmartButton>
               <p className="text-sm text-[#b9b3a6]">
-                Coordinación directa por WhatsApp:{' '}
+                Pago seguro en Hotmart o consultas por WhatsApp:{' '}
                 <a
                   href={WA_LINKS.general}
                   target="_blank"

@@ -278,9 +278,9 @@ export interface FaqItem {
 
 export const FAQ_ITEMS: FaqItem[] = [
   {
-    question: '¿Cómo recibo el PDF después de solicitarlo?',
+    question: '¿Cómo recibo el PDF después de comprarlo?',
     answer:
-      'Tocás cualquier botón verde de WhatsApp, me enviás el mensaje automático y coordinamos el pago y el envío inmediato del archivo PDF de 30 páginas.',
+      'Tocás cualquier botón verde de compra para pagar de forma segura en Hotmart con entrega digital inmediata, o si preferís coordinar por WhatsApp presiona los enlaces de consulta y te ayudo personalmente.',
   },
   {
     question: '¿Se puede leer en celular o proyectar en clase?',

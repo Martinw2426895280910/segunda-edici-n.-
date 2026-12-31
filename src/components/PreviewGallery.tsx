@@ -1,6 +1,6 @@
 import { ZoomIn } from 'lucide-react';
 import { PREVIEW_PLATES, WA_LINKS } from '../data/bookData';
-import { WhatsAppButton } from './WhatsAppButton';
+import { HotmartButton } from './HotmartButton';
 
 interface PreviewGalleryProps {
   onOpenLightbox: (id: string) => void;
@@ -41,11 +41,11 @@ export function PreviewGallery({ onOpenLightbox }: PreviewGalleryProps) {
             </p>
 
             <div className="mt-8 flex flex-col items-start gap-3">
-              <WhatsAppButton href={WA_LINKS.general} size="lg" fullWidth>
-                Quiero ver el libro completo
-              </WhatsAppButton>
+              <HotmartButton size="lg" fullWidth>
+                Comprar ahora — Pago seguro
+              </HotmartButton>
               <p className="text-sm text-[#b9b3a6]">
-                Respuesta rápida por WhatsApp:{' '}
+                ¿Preferís consultar por WhatsApp?{' '}
                 <a
                   href={WA_LINKS.general}
                   target="_blank"

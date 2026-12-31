@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Menu, X } from 'lucide-react';
-import { WA_LINKS } from '../data/bookData';
-import { WhatsAppButton } from './WhatsAppButton';
+import { HotmartButton } from './HotmartButton';
 
 const NAV_ITEMS = [
   { label: 'Vista previa', href: '#vista-previa' },
@@ -52,14 +51,14 @@ export function TopBar() {
 
         <div className="flex items-center gap-2 shrink-0">
           <div className="hidden sm:block">
-            <WhatsAppButton href={WA_LINKS.general} size="sm">
-              Pedir PDF
-            </WhatsAppButton>
+            <HotmartButton size="sm">
+              Comprar ahora
+            </HotmartButton>
           </div>
           <div className="sm:hidden">
-            <WhatsAppButton href={WA_LINKS.general} size="sm" showBlinkDot={false}>
-              Pedir PDF
-            </WhatsAppButton>
+            <HotmartButton size="sm" showBlinkDot={false}>
+              Comprar
+            </HotmartButton>
           </div>
           <button
             type="button"

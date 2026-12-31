@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { ChevronLeft, ChevronRight, X } from 'lucide-react';
-import { WA_LINKS, type GalleryItem } from '../data/bookData';
-import { WhatsAppButton } from './WhatsAppButton';
+import { type GalleryItem } from '../data/bookData';
+import { HotmartButton } from './HotmartButton';
 
 interface LightboxModalProps {
   items: GalleryItem[];
@@ -117,9 +117,9 @@ export function LightboxModal({
           <p className="text-sm leading-relaxed text-[#cfc9bc] max-w-xl">
             {activeItem.caption}
           </p>
-          <WhatsAppButton href={WA_LINKS.general} size="sm" className="shrink-0">
-            Solicitar PDF
-          </WhatsAppButton>
+          <HotmartButton size="sm" className="shrink-0">
+            Comprar ahora
+          </HotmartButton>
         </div>
       </div>
     </div>
