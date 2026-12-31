@@ -30,7 +30,8 @@ export function FinalCtaFooter() {
           <p className="mt-4 text-base sm:text-lg leading-relaxed text-[#d7d2c6]">
             Llevate la edición corregida de 30 páginas de{' '}
             <strong className="font-semibold text-[#faf7f0]">Anatomía Solar</strong>{' '}
-            + el acceso al bono interactivo 3D directamente por WhatsApp.
+            + 2 cuadernillos prácticos de regalo + acceso al bono interactivo 3D
+            directamente por WhatsApp.
           </p>
 
           <div className="mt-9 flex justify-center">

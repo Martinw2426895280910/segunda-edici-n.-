@@ -9,19 +9,19 @@ export function FaqSection() {
   return (
     <section
       id="preguntas"
-      className="border-b border-white/10 bg-[#070c18] py-16 md:py-24"
+      className="bg-[#050914] py-20 md:py-28"
     >
-      <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-        <div className="text-center max-w-2xl mx-auto">
-          <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#f5c451]">
+      <div className="mx-auto max-w-3xl px-5 sm:px-8">
+        <div className="text-center">
+          <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#f5c451]">
             Preguntas frecuentes
           </p>
-          <h2 className="mt-2.5 font-display text-3xl sm:text-4xl font-bold tracking-tight text-[#faf7f0]">
+          <h2 className="mt-3 font-display text-3xl sm:text-4xl font-bold tracking-tight text-[#faf7f0]">
             Despejá tus dudas antes de pedirlo
           </h2>
         </div>
 
-        <div className="mt-10 divide-y divide-white/10 border-t border-b border-white/10">
+        <div className="mt-12 divide-y divide-white/10">
           {FAQ_ITEMS.map((item, idx) => {
             const isOpen = openIndex === idx;
             const panelId = `faq-panel-${idx}`;
@@ -34,7 +34,7 @@ export function FaqSection() {
                   aria-controls={panelId}
                   className="flex w-full items-center justify-between gap-4 py-5 text-left transition-colors hover:text-[#f5c451] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f5c451]"
                 >
-                  <span className="font-display text-base sm:text-lg font-semibold text-[#faf7f0]">
+                  <span className="font-display text-base sm:text-lg font-medium text-[#faf7f0]">
                     {item.question}
                   </span>
                   <ChevronDown
@@ -44,7 +44,7 @@ export function FaqSection() {
                   />
                 </button>
                 {isOpen && (
-                  <div id={panelId} className="pb-5 pr-8">
+                  <div id={panelId} className="pb-6 pr-8">
                     <p className="text-sm sm:text-base leading-relaxed text-[#cfc9bc]">
                       {item.answer}
                     </p>
@@ -55,7 +55,7 @@ export function FaqSection() {
           })}
         </div>
 
-        <div className="mt-10 text-center">
+        <div className="mt-12 text-center">
           <WhatsAppButton href={WA_LINKS.inquiry} variant="gold" size="md" fullWidth>
             Hacer una consulta por WhatsApp
           </WhatsAppButton>

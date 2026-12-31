@@ -7,13 +7,16 @@ export function buildWhatsAppUrl(message: string): string {
 
 export const WA_LINKS = {
   general: buildWhatsAppUrl(
-    'Hola Dr. Martin White, quiero solicitar el PDF de Anatomía Solar (30 páginas) con el bono 3D.'
+    'Hola Dr. Martin White, quiero solicitar el PDF de Anatomía Solar (30 páginas) con los 2 cuadernillos prácticos de regalo y el bono 3D.'
+  ),
+  workbooks: buildWhatsAppUrl(
+    'Hola Dr. Martin White, quiero pedir Anatomía Solar con los 2 cuadernillos de entrenamiento matemáticos de regalo y el bono 3D.'
   ),
   educator: buildWhatsAppUrl(
-    'Hola, soy docente/estudiante y quiero adquirir la guía visual Anatomía Solar.'
+    'Hola, soy docente/estudiante y quiero adquirir la guía visual Anatomía Solar con los 2 cuadernillos de regalo.'
   ),
   inquiry: buildWhatsAppUrl(
-    'Hola, tengo una consulta sobre el libro Anatomía Solar (30 páginas).'
+    'Hola, tengo una consulta sobre el libro Anatomía Solar (30 páginas) y los cuadernillos de regalo.'
   ),
 } as const;
 
@@ -47,36 +50,12 @@ export const PREVIEW_PLATES: GalleryItem[] = [
     alt: 'Lámina 01 Anatomía Solar',
   },
   {
-    id: 'lamina-02',
-    code: '02',
-    title: 'Rayos Solares',
-    caption: 'Espectro UVA, UVB, UVC, luz visible, infrarrojo y protección natural de la capa de ozono.',
-    src: '/images/lamina-02-rayos-solares.jpg',
-    alt: 'Lámina 02 Rayos Solares',
-  },
-  {
-    id: 'lamina-04',
-    code: '04',
-    title: 'Zona Radiativa',
-    caption: 'El lento viaje aleatorio de los fotones a través de capas de plasma extremadamente densas.',
-    src: '/images/lamina-04-zona-radiativa.jpg',
-    alt: 'Lámina 04 Zona Radiativa',
-  },
-  {
     id: 'lamina-08',
     code: '08',
     title: 'Erupciones Solares',
     caption: 'Reconexión magnética, eyecciones de masa coronal y clasificación científica de clases A a X.',
     src: '/images/lamina-08-erupciones-solares.jpg',
     alt: 'Lámina 08 Erupciones Solares',
-  },
-  {
-    id: 'lamina-11',
-    code: '11',
-    title: 'Magnetismo Solar',
-    caption: 'Efecto dínamo, rotación diferencial del plasma e inversión polar del campo magnético.',
-    src: '/images/lamina-11-magnetismo-solar.jpg',
-    alt: 'Lámina 11 Magnetismo Solar',
   },
 ];
 
@@ -91,7 +70,48 @@ export const STATS: StatItem[] = [
   { value: '30', label: 'Páginas en PDF de alta legibilidad' },
   { value: '16', label: 'Láminas visuales fondo negro y dorado' },
   { value: '13', label: 'Capítulos con datos clave y repaso' },
-  { value: '1 Bono', label: 'Acceso a Plataforma Solar 3D' },
+  { value: '2 + 3D', label: '2 cuadernillos de regalo y Plataforma 3D' },
+];
+
+export interface WorkbookChallengeItem {
+  index: string;
+  title: string;
+  detail: string;
+}
+
+export const WORKBOOK_CHALLENGES: WorkbookChallengeItem[] = [
+  {
+    index: '01',
+    title: 'Fusión termonuclear en el núcleo solar',
+    detail: 'Cálculo energético y verificación de escala física.',
+  },
+  {
+    index: '02',
+    title: 'Penetración fotónica UV en la epidermis',
+    detail: 'Atenuación exponencial y dosis acumulada por cálculo integral.',
+  },
+  {
+    index: '03',
+    title: 'Asimilación diaria de CO₂ en las hojas',
+    detail: 'Modelado de flujos metabólicos y lectura crítica de gráficas.',
+  },
+  {
+    index: '04',
+    title: 'Balance térmico en animal ectotermo',
+    detail: 'Integración de variables físicas y fisiológicas.',
+  },
+  {
+    index: '05',
+    title: 'Columna estratosférica de ozono',
+    detail: 'Perfiles de densidad expresados en Unidades Dobson.',
+  },
+];
+
+export const WORKBOOK_FEATURES: string[] = [
+  'Consignas prácticas listas para resolver',
+  'Resoluciones verificadas paso a paso',
+  'Esquemas visuales de alto rigor técnico',
+  'Ejemplos similares de aplicación real',
 ];
 
 export interface AudienceItem {
@@ -181,7 +201,6 @@ export const CHAPTERS: ChapterItem[] = [
     title: 'Rayos solares',
     description: 'Espectro UVA, UVB, UVC, visible, IR y capa de ozono.',
     category: 'Atmósfera',
-    previewId: 'lamina-02',
   },
   {
     number: '03',
@@ -194,7 +213,6 @@ export const CHAPTERS: ChapterItem[] = [
     title: 'Zona radiativa',
     description: 'El lento viaje de los fotones durante millones de años.',
     category: 'Estructura interna',
-    previewId: 'lamina-04',
   },
   {
     number: '05',
@@ -238,7 +256,6 @@ export const CHAPTERS: ChapterItem[] = [
     title: 'Magnetismo solar',
     description: 'Efecto dínamo y rotación diferencial.',
     category: 'Actividad magnética',
-    previewId: 'lamina-11',
   },
   {
     number: '12',

@@ -6,6 +6,7 @@ import { WhatsAppButton } from './WhatsAppButton';
 const NAV_ITEMS = [
   { label: 'Vista previa', href: '#vista-previa' },
   { label: 'Contenido', href: '#contenido' },
+  { label: 'Regalos', href: '#regalos' },
   { label: 'Bono 3D', href: '#bono-3d' },
   { label: 'Preguntas', href: '#preguntas' },
 ];

@@ -24,38 +24,22 @@ export function ChaptersSection({ onOpenLightbox }: ChaptersSectionProps) {
   return (
     <section
       id="contenido"
-      className="border-b border-white/10 bg-[#070c18] py-16 md:py-24"
+      className="relative overflow-hidden bg-gradient-to-b from-[#050914] via-[#070d1c] to-[#050914] py-20 md:py-28"
     >
-      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-          <div className="lg:col-span-5 lg:sticky lg:top-24">
-            <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#f5c451]">
-              Contenido completo
+      <div className="mx-auto max-w-6xl px-5 sm:px-8">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div className="lg:col-span-6">
+            <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#f5c451]">
+              Recorrido completo
             </p>
-            <h2 className="mt-2.5 font-display text-3xl sm:text-4xl font-bold tracking-tight text-[#faf7f0]">
-              Los 13 capítulos incluidos
+            <h2 className="mt-3 font-display text-3xl sm:text-4xl lg:text-[2.6rem] font-bold tracking-tight leading-[1.1] text-[#faf7f0]">
+              Los 13 capítulos que vas a explorar
             </h2>
-            <p className="mt-3 text-base leading-relaxed text-[#cfc9bc]">
-              Recorrido progresivo desde el núcleo termonuclear hasta la corona
-              solar y el impacto del viento solar en la Tierra.
+            <p className="mt-4 max-w-lg text-base sm:text-lg leading-relaxed text-[#cfc9bc]">
+              Desde el núcleo termonuclear hasta la corona solar y el impacto
+              del viento solar en la Tierra, explicado con rigor y lenguaje
+              claro.
             </p>
-
-            <div className="mt-7 overflow-hidden rounded-2xl border border-[#f5c451]/25 bg-[#050914]">
-              <div className="aspect-[4/3] w-full overflow-hidden">
-                <img
-                  src={solarCutawayImg}
-                  alt="Corte transversal ilustrado del Sol mostrando núcleo, zona radiativa, zona convectiva, fotosfera y corona"
-                  loading="lazy"
-                  referrerPolicy="no-referrer"
-                  className="h-full w-full object-cover"
-                />
-              </div>
-              <div className="border-t border-white/10 px-4 py-3 flex items-center justify-between text-xs text-[#cfc9bc]">
-                <span>6 capas internas y atmosféricas</span>
-                <span className="font-mono tabular-nums text-[#f5c451]">15.000.000 K</span>
-              </div>
-            </div>
-
             <div className="mt-7">
               <WhatsAppButton href={WA_LINKS.general} size="md" fullWidth>
                 Pedir Anatomía Solar por WhatsApp
@@ -63,71 +47,77 @@ export function ChaptersSection({ onOpenLightbox }: ChaptersSectionProps) {
             </div>
           </div>
 
-          <div className="lg:col-span-7">
-            <div
-              role="tablist"
-              aria-label="Filtrar capítulos por tema"
-              className="flex flex-wrap gap-2 pb-6 border-b border-white/10"
-            >
-              {CHAPTER_CATEGORIES.map((category) => {
-                const isActive = selectedCategory === category;
-                return (
-                  <button
-                    key={category}
-                    type="button"
-                    role="tab"
-                    aria-selected={isActive}
-                    onClick={() => setSelectedCategory(category)}
-                    className={`rounded-lg px-3.5 py-2 text-xs sm:text-sm font-medium transition-colors whitespace-nowrap cursor-pointer ${
-                      isActive
-                        ? 'bg-[#f5c451] text-[#050914] font-semibold'
-                        : 'border border-white/15 bg-white/[0.03] text-[#d7d2c6] hover:border-[#f5c451]/50 hover:text-[#f5c451]'
-                    }`}
-                  >
-                    {category}
-                  </button>
-                );
-              })}
+          <div className="lg:col-span-6 flex justify-center">
+            <div className="relative w-full max-w-md">
+              <div
+                aria-hidden="true"
+                className="absolute inset-4 rounded-full bg-[#f5c451]/15 blur-3xl pointer-events-none"
+              />
+              <img
+                src={solarCutawayImg}
+                alt="Corte transversal ilustrado del Sol mostrando núcleo, zona radiativa, zona convectiva, fotosfera y corona"
+                loading="lazy"
+                referrerPolicy="no-referrer"
+                className="relative w-full rounded-2xl object-cover shadow-[0_24px_60px_-20px_rgba(0,0,0,0.85)]"
+              />
             </div>
+          </div>
+        </div>
 
-            <div className="divide-y divide-white/10 border-b border-white/10">
-              {visibleChapters.map((chapter) => (
-                <article
-                  key={chapter.number}
-                  className="flex items-start justify-between gap-4 py-4 sm:py-5"
-                >
-                  <div className="flex items-start gap-4">
-                    <span className="font-mono text-sm font-semibold tabular-nums text-[#f5c451] pt-0.5 shrink-0">
-                      {chapter.number}
-                    </span>
-                    <div>
-                      <h3 className="font-display text-base sm:text-lg font-semibold text-[#faf7f0]">
-                        {chapter.title}
-                      </h3>
-                      <p className="mt-1 text-sm leading-relaxed text-[#cfc9bc]">
-                        {chapter.description}
-                      </p>
-                    </div>
-                  </div>
+        <div
+          role="tablist"
+          aria-label="Filtrar capítulos por tema"
+          className="mt-14 flex flex-wrap gap-x-7 gap-y-3 border-b border-white/10"
+        >
+          {CHAPTER_CATEGORIES.map((category) => {
+            const isActive = selectedCategory === category;
+            return (
+              <button
+                key={category}
+                type="button"
+                role="tab"
+                aria-selected={isActive}
+                onClick={() => setSelectedCategory(category)}
+                className={`pb-3 text-sm font-medium transition-colors whitespace-nowrap cursor-pointer border-b-2 -mb-px ${
+                  isActive
+                    ? 'border-[#f5c451] text-[#f5c451]'
+                    : 'border-transparent text-[#b9b3a6] hover:text-[#faf7f0]'
+                }`}
+              >
+                {category}
+              </button>
+            );
+          })}
+        </div>
 
-                  {chapter.previewId ? (
+        <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-x-14 gap-y-7">
+          {visibleChapters.map((chapter) => (
+            <article key={chapter.number} className="flex items-start gap-4">
+              <span className="font-mono text-sm font-semibold tabular-nums text-[#f5c451] pt-1 shrink-0">
+                {chapter.number}
+              </span>
+              <div className="min-w-0">
+                <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+                  <h3 className="font-display text-lg font-semibold text-[#faf7f0]">
+                    {chapter.title}
+                  </h3>
+                  {chapter.previewId && (
                     <button
                       type="button"
                       onClick={() => onOpenLightbox(chapter.previewId!)}
-                      className="inline-flex items-center gap-1.5 rounded-lg border border-[#f5c451]/35 bg-[#0b1326] px-3 py-1.5 text-xs font-medium text-[#f5c451] hover:bg-[#f5c451] hover:text-[#050914] transition-colors shrink-0 cursor-pointer whitespace-nowrap"
+                      className="inline-flex items-center gap-1 text-xs font-medium text-[#f5c451] underline underline-offset-4 hover:text-[#ffd875] transition-colors cursor-pointer whitespace-nowrap"
                     >
                       <ZoomIn className="h-3.5 w-3.5" />
-                      <span className="hidden sm:inline">Ver lámina</span>
+                      <span>Ver adelanto</span>
                     </button>
-                  ) : (
-                    <span className="text-xs font-mono uppercase tracking-[0.1em] text-[#8d877a] shrink-0 pt-1 hidden sm:inline">
-                      {chapter.category}
-                    </span>
                   )}
-                </article>
-              ))}
-            </div>
-          </div>
+                </div>
+                <p className="mt-1 text-sm sm:text-[15px] leading-relaxed text-[#cfc9bc]">
+                  {chapter.description}
+                </p>
+              </div>
+            </article>
+          ))}
         </div>
       </div>
     </section>

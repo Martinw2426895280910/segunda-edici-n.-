@@ -8,6 +8,7 @@ import { HeroSection } from './components/HeroSection';
 import { LightboxModal } from './components/LightboxModal';
 import { PreviewGallery } from './components/PreviewGallery';
 import { TopBar } from './components/TopBar';
+import { WorkbooksGiftSection } from './components/WorkbooksGiftSection';
 import { ALL_LIGHTBOX_ITEMS } from './data/bookData';
 
 export default function App() {
@@ -21,6 +22,7 @@ export default function App() {
         <PreviewGallery onOpenLightbox={setActiveLightboxId} />
         <AudienceAndIncludes />
         <ChaptersSection onOpenLightbox={setActiveLightboxId} />
+        <WorkbooksGiftSection />
         <BonusAndAuthor />
         <FaqSection />
         <FinalCtaFooter />
