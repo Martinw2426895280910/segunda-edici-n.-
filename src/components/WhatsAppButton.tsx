@@ -41,9 +41,9 @@ export function WhatsAppButton({
   const variantClasses =
     variant === 'gold'
       ? 'btn-pulse-gold bg-gradient-to-r from-[#f5c451] via-[#f7d276] to-[#e4ab2e] text-[#050914] font-bold hover:from-[#ffd670] hover:to-[#f5c451]'
-      : 'btn-pulse-wa bg-gradient-to-r from-[#25d366] via-[#2fe072] to-[#1ab655] text-[#04140a] font-bold hover:from-[#34e478] hover:to-[#22c55e]';
+      : 'btn-pulse-wa bg-gradient-to-b from-[#15803d] via-[#166534] to-[#14532d] text-white font-bold hover:from-[#16a34a] hover:via-[#15803d] hover:to-[#166534]';
 
-  const dotColor = variant === 'gold' ? 'bg-[#050914]' : 'bg-[#04140a]';
+  const dotColor = variant === 'gold' ? 'bg-[#050914]' : 'bg-white';
 
   return (
     <a
@@ -61,11 +61,13 @@ export function WhatsAppButton({
       {showBlinkDot && (
         <span
           aria-hidden="true"
-          className={`blink-dot h-2 w-2 shrink-0 rounded-full ${dotColor}`}
+          className={`relative z-10 blink-dot h-2 w-2 shrink-0 rounded-full ${dotColor}`}
         />
       )}
-      <WhatsAppIcon className={size === 'sm' ? 'h-4 w-4 shrink-0' : 'h-5 w-5 shrink-0'} />
-      <span>{children}</span>
+      <WhatsAppIcon
+        className={`relative z-10 ${size === 'sm' ? 'h-4 w-4 shrink-0' : 'h-5 w-5 shrink-0'}`}
+      />
+      <span className="relative z-10">{children}</span>
     </a>
   );
 }

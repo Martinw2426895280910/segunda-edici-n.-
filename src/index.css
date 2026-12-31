@@ -30,32 +30,26 @@
 @keyframes wa-glow-pulse {
   0%, 100% {
     box-shadow:
-      0 0 0 0 rgba(37, 211, 102, 0.58),
-      0 10px 28px -8px rgba(37, 211, 102, 0.55);
-    filter: brightness(1);
-    transform: translateZ(0) scale(1);
+      0 0 0 0 rgba(34, 197, 94, 0.6),
+      0 10px 26px -8px rgba(34, 197, 94, 0.55);
   }
   50% {
     box-shadow:
-      0 0 0 11px rgba(37, 211, 102, 0),
-      0 14px 36px -4px rgba(37, 211, 102, 0.85);
-    filter: brightness(1.08);
-    transform: translateZ(0) scale(1.022);
+      0 0 0 10px rgba(34, 197, 94, 0),
+      0 14px 34px -4px rgba(34, 197, 94, 0.8);
   }
 }
 
 @keyframes wa-gold-pulse {
   0%, 100% {
     box-shadow:
-      0 0 0 0 rgba(245, 196, 81, 0.45),
+      0 0 0 0 rgba(245, 196, 81, 0.5),
       0 8px 24px -8px rgba(245, 196, 81, 0.42);
-    filter: brightness(1);
   }
   50% {
     box-shadow:
       0 0 0 9px rgba(245, 196, 81, 0),
-      0 12px 32px -4px rgba(245, 196, 81, 0.68);
-    filter: brightness(1.07);
+      0 12px 30px -4px rgba(245, 196, 81, 0.68);
   }
 }
 
@@ -91,19 +85,20 @@
 .btn-pulse-wa {
   position: relative;
   overflow: hidden;
+  isolation: isolate;
   animation: wa-glow-pulse 1.85s ease-in-out infinite;
-  will-change: transform, box-shadow, filter;
 }
 
 .btn-pulse-wa::after {
   content: "";
   position: absolute;
   inset: 0;
+  z-index: 0;
   width: 48%;
   background: linear-gradient(
     90deg,
     transparent,
-    rgba(255, 255, 255, 0.34),
+    rgba(255, 255, 255, 0.24),
     transparent
   );
   animation: wa-shimmer 2.8s ease-in-out infinite;
@@ -112,12 +107,12 @@
 
 .btn-pulse-wa:hover {
   animation-play-state: paused;
-  filter: brightness(1.1);
 }
 
 .btn-pulse-gold {
   position: relative;
   overflow: hidden;
+  isolation: isolate;
   animation: wa-gold-pulse 2.2s ease-in-out infinite;
 }
 
@@ -125,11 +120,12 @@
   content: "";
   position: absolute;
   inset: 0;
+  z-index: 0;
   width: 45%;
   background: linear-gradient(
     90deg,
     transparent,
-    rgba(255, 255, 255, 0.32),
+    rgba(255, 255, 255, 0.26),
     transparent
   );
   animation: wa-shimmer 3.2s ease-in-out infinite;

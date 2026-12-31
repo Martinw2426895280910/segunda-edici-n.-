@@ -68,9 +68,9 @@ export function FinalCtaFooter() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Pedir Anatomía Solar ahora por WhatsApp"
-        className="wa-fab-animate fixed bottom-4 right-4 z-30 inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#25d366] to-[#1ab655] px-4 py-3 text-sm font-bold text-[#04140a] shadow-2xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f5c451]"
+        className="wa-fab-animate fixed bottom-4 right-4 z-30 inline-flex items-center gap-2 rounded-full bg-gradient-to-b from-[#15803d] via-[#166534] to-[#14532d] px-4 py-3 text-sm font-bold text-white shadow-2xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f5c451]"
       >
-        <span aria-hidden="true" className="blink-dot h-2 w-2 rounded-full bg-[#04140a]" />
+        <span aria-hidden="true" className="blink-dot h-2 w-2 rounded-full bg-white" />
         <WhatsAppIcon className="h-5 w-5 shrink-0" />
         <span className="whitespace-nowrap">Pedir PDF ahora</span>
       </a>

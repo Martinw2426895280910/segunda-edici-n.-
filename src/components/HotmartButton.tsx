@@ -46,7 +46,7 @@ export function HotmartButton({
       type="button"
       data-hotmart-off={HOTMART_OFFER_ID}
       className={[
-        'btn-pulse-wa inline-flex items-center justify-center rounded-xl bg-gradient-to-b from-[#32d74b] via-[#22c55e] to-[#15803d] text-[#04140a] font-bold transition-colors duration-200 hover:from-[#4ade80] hover:to-[#16a34a] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f5c451] cursor-pointer text-center leading-tight',
+        'btn-pulse-wa inline-flex items-center justify-center rounded-xl bg-gradient-to-b from-[#15803d] via-[#166534] to-[#14532d] text-white font-bold transition-colors duration-200 hover:from-[#16a34a] hover:via-[#15803d] hover:to-[#166534] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f5c451] cursor-pointer text-center leading-tight',
         sizeClasses,
         fullWidth ? 'w-full sm:w-auto' : '',
         className,
@@ -55,11 +55,13 @@ export function HotmartButton({
       {showBlinkDot && (
         <span
           aria-hidden="true"
-          className="blink-dot h-2 w-2 shrink-0 rounded-full bg-[#04140a]"
+          className="relative z-10 blink-dot h-2 w-2 shrink-0 rounded-full bg-white"
         />
       )}
-      <ShoppingBag className={size === 'sm' ? 'h-4 w-4 shrink-0' : 'h-5 w-5 shrink-0'} />
-      <span>{children}</span>
+      <ShoppingBag
+        className={`relative z-10 ${size === 'sm' ? 'h-4 w-4 shrink-0' : 'h-5 w-5 shrink-0'}`}
+      />
+      <span className="relative z-10">{children}</span>
     </button>
   );
 }
