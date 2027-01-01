@@ -1,9 +1,13 @@
-import { Mail } from 'lucide-react';
+import { Mail, Orbit } from 'lucide-react';
 import bonusPlatformImg from '../assets/images/bonus_solar_platform_1798562274733.jpg';
 import { AUTHOR_EMAIL, WA_LINKS } from '../data/bookData';
 import { HotmartButton } from './HotmartButton';
 
-export function BonusAndAuthor() {
+interface BonusAndAuthorProps {
+  onOpenPlatform3D: () => void;
+}
+
+export function BonusAndAuthor({ onOpenPlatform3D }: BonusAndAuthorProps) {
   return (
     <section
       id="bono-3d"
@@ -24,10 +28,21 @@ export function BonusAndAuthor() {
               física solar más allá del libro.
             </p>
 
-            <div className="mt-8 flex flex-col items-start gap-3">
-              <HotmartButton size="lg" fullWidth>
-                Comprar PDF + Regalos + Bono 3D
+            <div className="mt-8 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3.5">
+              <button
+                type="button"
+                onClick={onOpenPlatform3D}
+                className="btn-pulse-gold inline-flex items-center justify-center gap-2.5 rounded-xl bg-gradient-to-r from-[#f5c451] via-[#f7d276] to-[#e4ab2e] px-6 py-4 text-base font-bold text-[#050914] hover:from-[#ffd670] hover:to-[#f5c451] transition-colors cursor-pointer"
+              >
+                <Orbit className="relative z-10 h-5 w-5 shrink-0" />
+                <span className="relative z-10">Ingresar a la Plataforma 3D</span>
+              </button>
+
+              <HotmartButton size="md" fullWidth>
+                Comprar PDF + Bono 3D
               </HotmartButton>
+            </div>
+            <div className="mt-3">
               <p className="text-sm text-[#b9b3a6]">
                 Pago seguro en Hotmart o consultas por WhatsApp:{' '}
                 <a
@@ -48,13 +63,24 @@ export function BonusAndAuthor() {
                 aria-hidden="true"
                 className="absolute -inset-5 rounded-full bg-[#f5c451]/12 blur-3xl pointer-events-none"
               />
-              <img
-                src={bonusPlatformImg}
-                alt="Computadora y tablet mostrando un modelo interactivo 3D del Sol con capas internas iluminadas"
-                loading="lazy"
-                referrerPolicy="no-referrer"
-                className="relative w-full rounded-2xl object-cover shadow-[0_30px_70px_-20px_rgba(0,0,0,0.85)]"
-              />
+              <button
+                type="button"
+                onClick={onOpenPlatform3D}
+                aria-label="Abrir la Plataforma Solar Interactiva 3D"
+                className="group relative block w-full overflow-hidden rounded-2xl shadow-[0_30px_70px_-20px_rgba(0,0,0,0.85)] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f5c451]"
+              >
+                <img
+                  src={bonusPlatformImg}
+                  alt="Computadora y tablet mostrando un modelo interactivo 3D del Sol con capas internas iluminadas"
+                  loading="lazy"
+                  referrerPolicy="no-referrer"
+                  className="w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                />
+                <span className="absolute bottom-4 left-4 inline-flex items-center gap-2 rounded-full bg-[#050914]/88 border border-[#f5c451]/50 px-4 py-2 text-xs sm:text-sm font-bold text-[#f5c451] backdrop-blur-sm">
+                  <Orbit className="h-4 w-4" />
+                  Tocar para abrir en 3D
+                </span>
+              </button>
             </div>
           </div>
         </div>

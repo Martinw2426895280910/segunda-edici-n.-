@@ -1,4 +1,4 @@
-import { Check, Eye, ZoomIn } from 'lucide-react';
+import { Check, Eye, Orbit, ZoomIn } from 'lucide-react';
 import heroCoronaImg from '../assets/images/hero_solar_corona_1798562274156.jpg';
 import {
   BOOK_COVER,
@@ -10,9 +10,13 @@ import { WhatsAppButton } from './WhatsAppButton';
 
 interface HeroSectionProps {
   onOpenLightbox: (id: string) => void;
+  onOpenPlatform3D: () => void;
 }
 
-export function HeroSection({ onOpenLightbox }: HeroSectionProps) {
+export function HeroSection({
+  onOpenLightbox,
+  onOpenPlatform3D,
+}: HeroSectionProps) {
   return (
     <section
       id="inicio"
@@ -70,7 +74,7 @@ export function HeroSection({ onOpenLightbox }: HeroSectionProps) {
               </WhatsAppButton>
             </div>
 
-            <div className="mt-4">
+            <div className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-2.5">
               <a
                 href="#vista-previa"
                 className="inline-flex items-center gap-2 text-sm font-medium text-[#d7d2c6] hover:text-[#f5c451] transition-colors whitespace-nowrap"
@@ -80,6 +84,17 @@ export function HeroSection({ onOpenLightbox }: HeroSectionProps) {
                   Ver un adelanto del interior
                 </span>
               </a>
+
+              <button
+                type="button"
+                onClick={onOpenPlatform3D}
+                className="inline-flex items-center gap-2 text-sm font-semibold text-[#f5c451] hover:text-[#ffd875] transition-colors whitespace-nowrap cursor-pointer"
+              >
+                <Orbit className="h-4 w-4 shrink-0" />
+                <span className="underline underline-offset-8 decoration-[#f5c451]/45 hover:decoration-[#ffd875]">
+                  Ingresar a la Plataforma 3D
+                </span>
+              </button>
             </div>
 
             <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2.5 text-sm text-[#c7c1b4]">
